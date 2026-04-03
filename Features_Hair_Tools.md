@@ -2,7 +2,7 @@
 
 ![hair.png](images/2016694719-hair.png)
 
-* [Make Hair](Features_Features_Hair_Make_Hair): Convert the active, hair mesh to particle hair of the other selected, human mesh. To avoid confusion, the meshes are listed right below.
+* [Make Hair](Features_Hair_Make_Hair): Convert the active, hair mesh to particle hair of the other selected, human mesh. To avoid confusion, the meshes are listed right below.
     * Hair: The hair mesh.
     * Human: The human mesh.
 
@@ -10,26 +10,26 @@
 
 ![hair-proxy.png](images/1805183191-hair-proxy.png)
 
-* [Make Hair Proxy](Features_Features_Hair_Make_Hair_Proxy): Make proxy for hair curves and add cloth simulation to it.
-* [Add Pinning Groups](Features_Features_Hair_Add_Pinning_Groups): Add hairpin group to mesh hair.
-* [Add Hair Rig](Features_Features_Hair_Add_Hair_Rig): Add an armature to mesh hair.Change particle hair settings.
-* [Set Envelopes](Features_Features_Hair_Set_Envelopes): Change the envelopes of all deform bones.
-* [Toggle Hair Locks](Features_Features_Hair_Toggle_Hair_Locks): Disable/enable locking of all deform bones.
+* [Make Hair Proxy](Features_Hair_Make_Hair_Proxy): Make proxy for hair curves and add cloth simulation to it.
+* [Add Pinning Groups](Features_Hair_Add_Pinning_Groups): Add hairpin group to mesh hair.
+* [Add Hair Rig](Features_Hair_Add_Hair_Rig): Add an armature to mesh hair.Change particle hair settings.
+* [Set Envelopes](Features_Hair_Set_Envelopes): Change the envelopes of all deform bones.
+* [Toggle Hair Locks](Features_Hair_Toggle_Hair_Locks): Disable/enable locking of all deform bones.
 
 ### Select Hairs ###
 
 ![select-hairs.png](images/727542446-select-hairs.png)
 
-* [Print Statistics](Features_Features_Low-poly_Print_Statistics): For each selected mesh, print the number of vertices, edges, and faces in the terminal window. This is the same tool as in the Low-Poly Section.
-* [Select Strands By Size](Features_Features_Hair_Select_Strands_By_Size): Select strands by the number of vertices.
-* [Select Strands By Width](Features_Features_Hair_Select_Strands_By_Width): Select strands no wider than threshold.
-* [Select Random Strands](Features_Features_Hair_Select_Random_Strands): Select a certain fraction of mesh hair strands in edit mode.
+* [Print Statistics](Features_Low-poly_Print_Statistics): For each selected mesh, print the number of vertices, edges, and faces in the terminal window. This is the same tool as in the Low-Poly Section.
+* [Select Strands By Size](Features_Hair_Select_Strands_By_Size): Select strands by the number of vertices.
+* [Select Strands By Width](Features_Hair_Select_Strands_By_Width): Select strands no wider than threshold.
+* [Select Random Strands](Features_Hair_Select_Random_Strands): Select a certain fraction of mesh hair strands in edit mode.
 
 ### Particle hair (Blender 3.x only) ###
 
-* [Update Hair](Features_Features_Hair_Update_Hair): Copy settings from active particle system to all other particle systems.
-* [Color Hair](Features_Features_Hair_Color_Hair): Change particle hair color.
-* [Combine Hairs](Features_Features_Hair_Combine_Hairs): Combine several hair particle systems into a single one. See the blog post on Combine Hairs details.
+* [Update Hair](Features_Hair_Update_Hair): Copy settings from active particle system to all other particle systems.
+* [Color Hair](Features_Hair_Color_Hair): Change particle hair color.
+* [Combine Hairs](Features_Hair_Combine_Hairs): Combine several hair particle systems into a single one. See the blog post on Combine Hairs details.
 
 
 ### Hair Types ###

@@ -2,12 +2,12 @@
 
 ![visibility.png](images/254349659-visibility.png)
 
-* [Add Shrinkwrap](Features_Features_Visibility_Add_Shrinkwrap): Add a shrinkwrap modifier to specified meshes to keep them above the active mesh. This is an alternative or complement to creating masks.
-* [Make Invisible](Features_Features_Visibility_Make_Invisible): Hide selected faces by assigning an invisible material to them.
-* [Create Masks](Features_Features_Visibility_Create_Masks): Create mask modifiers and vertex groups for the active mesh.
-* [Add Visibility Drivers](Features_Features_Visibility_Add_Visibility_Drivers): Create visibility drivers for all mesh children of the active armature.
-* [Remove Visibility Drivers](Features_Features_Visibility_Remove_Visibility_Drivers): Remove all visibility drivers from the active armature. 
-* [Add Shapekey Visibility Drivers](Features_Features_Visibility_Add_Shapekey_Visibility_Drivers): Add drivers to selected shapekeys, depending on the visibility of selected clothes.
+* [Add Shrinkwrap](Features_Visibility_Add_Shrinkwrap): Add a shrinkwrap modifier to specified meshes to keep them above the active mesh. This is an alternative or complement to creating masks.
+* [Make Invisible](Features_Visibility_Make_Invisible): Hide selected faces by assigning an invisible material to them.
+* [Create Masks](Features_Visibility_Create_Masks): Create mask modifiers and vertex groups for the active mesh.
+* [Add Visibility Drivers](Features_Visibility_Add_Visibility_Drivers): Create visibility drivers for all mesh children of the active armature.
+* [Remove Visibility Drivers](Features_Visibility_Remove_Visibility_Drivers): Remove all visibility drivers from the active armature. 
+* [Add Shapekey Visibility Drivers](Features_Visibility_Add_Shapekey_Visibility_Drivers): Add drivers to selected shapekeys, depending on the visibility of selected clothes.
 
 ![aiko-double.png](images/105757664-aiko-double.png)
 

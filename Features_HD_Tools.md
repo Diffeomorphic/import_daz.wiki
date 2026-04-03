@@ -2,13 +2,13 @@
 
 ![hdmesh.png](images/2047708552-hdmesh.png) 
 
-* [Make Multires](Features_Features_HD_Tools_Make_Multires): Convert HD mesh into mesh with multires modifier, and add vertex groups and extra UV layers.
-* [Bake Maps](Features_Features_HD_Tools_Bake_Maps): Bake normal/displacement maps for the selected HD meshes. Only available for meshes with multires modifiers, if the blend files has been stored and local textures have been saved.
-* [Load Baked Maps](Features_Features_HD_Tools_Load_Baked_Maps): Load baked normal/displacement maps for the selected meshes.
-* [Load Normal Maps](Features_Features_HD_Tools_Load_Normal_Maps): Load normal maps (from the HD Morphs DAZ add-on) to active material.
-* [Load Scalar Disp Maps](Features_Features_HD_Tools_Load_Scalar_Disp_Maps): Load scalar displacement maps (from the HD Morphs DAZ add-on) to active material.
-* [Load Vector Disp Maps](Features_Features_HD_Tools_Load_Vector_Disp_Maps): Load vector displacement maps (from the HD Morphs DAZ add-on) to active material.
-* [Add Driven Value Nodes](Features_Features_HD_Tools_Add_Driven_Value_Nodes): Add driven value nodes.
+* [Make Multires](Features_HD_Tools_Make_Multires): Convert HD mesh into mesh with multires modifier, and add vertex groups and extra UV layers.
+* [Bake Maps](Features_HD_Tools_Bake_Maps): Bake normal/displacement maps for the selected HD meshes. Only available for meshes with multires modifiers, if the blend files has been stored and local textures have been saved.
+* [Load Baked Maps](Features_HD_Tools_Load_Baked_Maps): Load baked normal/displacement maps for the selected meshes.
+* [Load Normal Maps](Features_HD_Tools_Load_Normal_Maps): Load normal maps (from the HD Morphs DAZ add-on) to active material.
+* [Load Scalar Disp Maps](Features_HD_Tools_Load_Scalar_Disp_Maps): Load scalar displacement maps (from the HD Morphs DAZ add-on) to active material.
+* [Load Vector Disp Maps](Features_HD_Tools_Load_Vector_Disp_Maps): Load vector displacement maps (from the HD Morphs DAZ add-on) to active material.
+* [Add Driven Value Nodes](Features_HD_Tools_Add_Driven_Value_Nodes): Add driven value nodes.
 
 Instead of exporting our DAZ Studio scene with the Export To Blender script, we can use script Export HD To Blender. When the duf file is imported into Blender with Mesh Fitting set to DBZ, two meshes are created: the usual mesh at base resolution, and a HD (high resolution or high density) mesh at high resolution. More info about HD meshes can be found in the following blog posts:
 
