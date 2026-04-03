@@ -7,11 +7,11 @@ The DAZ Importer is a Blender add-on for importing native DAZ Studio files (*.du
 
 [Stable version 5.1.0](https://www.dropbox.com/scl/fi/xhzuuk8b7ljc9q6e82elh/import_daz-5.1.0.zip?rlkey=dne3g99ooizo6oq5jx3w4owln&st=7jghklqg)
 
-[Previous releases](Previous%20Releases) 
+[Previous releases](Previous_Releases) 
 
-[Repository](https://bitbucket.org/Diffeomorphic/import_daz)
+[Repository](https://github.com/Diffeomorphic/import_daz)
 
-[Development version as a zip file](https://bitbucket.org/Diffeomorphic/import_daz/downloads/)
+[Development version as a zip file](https://github.com/Diffeomorphic/import_daz/archive/refs/heads/master.zip)
  
 [Stand-alone documentation](https://www.dropbox.com/scl/fi/p3dkh2zci2ffda8w4wkts/import_daz_wiki.pdf?rlkey=awngxzow98xrcmxaxph9he8l8&st=8r05k9e6)
 
