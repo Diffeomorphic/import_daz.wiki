@@ -1,0 +1,2 @@
+## Merge Toes ##
+When the rigs have been merged, we often want to merge the toes. Since Aiko is wearing shoes, there is no reason why we should want to pose the toes individually, so we press Merge Toes to let the big toe bone control all toes.

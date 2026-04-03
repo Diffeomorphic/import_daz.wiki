@@ -1,0 +1,3 @@
+## Make Decal ##
+
+Decals are a common way to add localized details to your textures. For humans, decals can be used to add e.g. tattoos, bruises and wounds, but decals can of course be equally well used on inanimate objects. Decals can be added in DAZ Studio, but it is much simpler to do it directly in Blender, in particular if you want to animate. For more information, see the blog post on [Decals](http://diffeomorphic.blogspot.com/2020/12/decals.html).
