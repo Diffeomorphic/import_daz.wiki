@@ -11,7 +11,6 @@
 * [Clear Morphs](Posing_Clear_Morphs): Reset all morphs of all types. 
 * [Disable Drivers](Posing_Disable_Drivers): Temporarily disable all drivers to improve performance
 * [Prune Action](Posing_Prune_Action): Remove F-curves which only contain trivial transformations (0 or 1) from the active action.
-* [Impose Locks And Limits](Posing_Impose_Locks_And_Limits): Modify the current pose so all bone lock and limit constraints are respected.
 * [Bake Pose To FK Rig](Posing_Bake_Pose_To_FK_Rig):
 * [Save Pose Preset](Posing_Save_Pose_Preset): Save the active pose or action to a pose preset file, which can be opened in DAZ Studio.
 * [Transfer Eye To Gaze](Posing_Transfer_Eye_Gaze): 
