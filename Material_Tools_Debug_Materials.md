@@ -6,6 +6,6 @@
 * [Tiles From Geograft](Material_Tools_Debug_Materials_Tiles_From_Geograft): Move geograft UV coordinates to same tile as body UVs.
 * [Fix Texture Tiles](Material_Tools_Debug_Materials_Fix_Texture_Tiles): Copy textures to the right directory and correct tile numbers. To fix incorrect Genesis 8.1 material names.
 * [Set UDIM Tile](Material_Tools_Debug_Materials_Set_UDIM_Tile): Move all UV coordinates of selected materials to specified UV tile
-* [Prune Node Tree](Material_Tools_Debug_Materials_Prune_Node_Tree): Prune all material node trees for selected meshes.
+* [Prune Node Trees](Material_Tools_Debug_Materials_Prune_Node_Trees): Prune all material node trees for selected meshes.
 * [Prune UV Maps](Material_Tools_Debug_Materials_Prune_UV_Maps): Remove unused UV maps.
 * [Make Shader Groups](Material_Tools_Debug_Materials_Make_Shader_Groups): Create shader groups for the active material.
