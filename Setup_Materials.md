@@ -10,7 +10,7 @@
 
 This section changes some material settings. Everything can of course be changed in the compositor (for Cycles materials) or in the material and texture contexts. However, meshes imported from DAZ Studio often have many materials - a Genesis 8 character has sixteen - and updating each of those manually would be tedious.
 
-More tools for handling materials can be found by enabling the [Material Tools](Setup_.._Features_Material_Tools) feature.
+More tools for handling materials can be found by enabling the [Material Tools](Material_Tools) feature.
 
 **FIXING BLENDER UNPACK. note by Alessandro Padovani.**
 

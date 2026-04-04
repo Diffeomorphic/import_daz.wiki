@@ -1,11 +1,11 @@
 ![rigpanel.png](images/3867481584-rigpanel.png)
 
-* [Simple IK](Setup_.._Features_Simple_IK)
-* [MHX](Setup_.._Features_MHX)
-* [Rigify](Setup_.._Features_Rigify)
-* [Figures](Setup_.._Features_Rigging_Tools_Figures)
-* [Chains](Setup_.._Features_Rigging_Tools_Chains)
-* [More Rigging Tools](Setup_.._Features_Rigging_Tools_More_Rigging_Tools)
+* [Simple IK](Simple_IK)
+* [MHX](MHX)
+* [Rigify](Rigify)
+* [Figures](Rigging_Tools_Figures)
+* [Chains](Rigging_Tools_Chains)
+* [More Rigging Tools](Rigging_Tools_More_Rigging_Tools)
 
 **NOTES** by Alessandro.
 
