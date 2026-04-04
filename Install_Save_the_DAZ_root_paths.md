@@ -4,7 +4,7 @@ Unlike OBJ or FBX files, a file from DAZ Studio (.duf, .dsf) is not self-contain
 
 ![daz-paths.png](images/102763068-daz-paths.png)
 
-It is absolutely mandatory that you have the same root paths in Blender as in DAZ Studio, because otherwise the Blender plug-in will not find your assets at all. In previous versions the way to fix this was [to type in the root paths by hand](Install_Install_https:__diffeomorphic.blogspot.com_p_setting-up-daz-library-paths.html). However, this is rather cumbersome, even if you only have to do it once if you save the settings afterwords. Now there is a script which automatically extracts all root paths in Daz Studio and saves them to a file that can be loaded in Blender.
+It is absolutely mandatory that you have the same root paths in Blender as in DAZ Studio, because otherwise the Blender plug-in will not find your assets at all. In previous versions the way to fix this was [to type in the root paths by hand](https://diffeomorphic.blogspot.com/p/setting-up-daz-library-paths.html). However, this is rather cumbersome, even if you only have to do it once if you save the settings afterwords. Now there is a script which automatically extracts all root paths in Daz Studio and saves them to a file that can be loaded in Blender.
 
 ![run-daz-script.png](images/2854853675-run-daz-script.png)
 

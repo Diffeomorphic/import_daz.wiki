@@ -1,6 +1,6 @@
 ### Morphing Armatures ###
 
-In DAZ Studio it is possible to create morphs that change both the character mesh and armature, so called ERC (Enhanced Remote Control) morphs. This corresponds to morphs that change the rest pose of an armature, which is not supported by Blender. The DAZ Importer adds some support for morphing armatures. For more information see the blog posts on [Morphing Armatures](Setup_Morphs_Setup_Morphs_https:__diffeomorphic.blogspot.com_2021_09_morphing-armatures.html) and [Morphing Armatures and Rendering](https://diffeomorphic.blogspot.com/2021/11/morphing-armatures-and-rendering.html).
+In DAZ Studio it is possible to create morphs that change both the character mesh and armature, so called ERC (Enhanced Remote Control) morphs. This corresponds to morphs that change the rest pose of an armature, which is not supported by Blender. The DAZ Importer adds some support for morphing armatures. For more information see the blog posts on [Morphing Armatures](https://diffeomorphic.blogspot.com/2021/09/morphing-armatures.html) and [Morphing Armatures and Rendering](https://diffeomorphic.blogspot.com/2021/11/morphing-armatures-and-rendering.html).
 
 ![load-erc.png](images/3927953380-load-erc.png)
 
@@ -25,7 +25,7 @@ And here the same morph after Morph Armature has been pressed.
 
 Automatically update morphing armatures on frame change. There are some caveats to be aware of.
 
-* Morphing armatures do not work if the DAZ Importer is disabled, e.g. on a render farm. To make auto-morphing work even when the DAZ Importer is disabled, we must load the file morph_armature.py into the text editor and register it. See the post on [Morphing Armatures](Setup_Morphs_Setup_Morphs_https:__diffeomorphic.blogspot.com_2021_09_morphing-armatures.html) for details.
+* Morphing armatures do not work if the DAZ Importer is disabled, e.g. on a render farm. To make auto-morphing work even when the DAZ Importer is disabled, we must load the file morph/armature.py into the text editor and register it. See the post on [Morphing Armatures](https://diffeomorphic.blogspot.com/2021/09/morphing-armatures.html) for details.
 * Morphing armatures are not updated during render. To render an animation with morphing armatures, use the Render Frames utility. 
 
 ### Render Frames ###

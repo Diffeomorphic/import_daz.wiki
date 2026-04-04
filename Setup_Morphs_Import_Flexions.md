@@ -1,5 +1,5 @@
 ## Import Flexions ##
-Importing Flexions works in the same way as [Face Units](Setup_Morphs_Setup_Morphs_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Setup_Morphs_Import_Units).
+Importing Flexions works in the same way as [Face Units](Setup_Morphs_Import_Units).
 
 Flexions are bone-driven morphs that simulate the flexing of muscles. They are a new additions to Genesis 8. 
 

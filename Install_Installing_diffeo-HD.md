@@ -2,7 +2,7 @@
 
 diffeo-HD is a plugin by Donald Dade to export HD scenes from DAZ Studio to Blender which is bundled with the DAZ Exporter. This will need DAZ studio, Blender and the diffeomorphic plugin to work. Below it's the official discussion.
 
-[https://bitbucket.org/Diffeomorphic/import_daz/issues/191/possible-speedup-for-the-hd-exporter](Install_Install_https:__bitbucket.org_Diffeomorphic_import_daz_issues_191_possible-speedup-for-the-hd-exporter)
+[https://bitbucket.org/Diffeomorphic/import/daz/issues/191/possible-speedup-for-the-hd-exporter](https://bitbucket.org/Diffeomorphic/import/daz/issues/191/possible-speedup-for-the-hd-exporter)
 
 ### Installation ###
 

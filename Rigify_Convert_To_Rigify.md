@@ -1,9 +1,9 @@
 ## Convert to Rigify ##
 DAZ characters can also be rerigged with the popular Rigify add-on by Nathan Vegdahl and others. Links to documentation about Rigify in general:
 
-[Official Rigify documentation](Rigify_https:__docs.blender.org_manual_en_2.81_addons_rigging_rigify.html)
+[Official Rigify documentation](https://docs.blender.org/manual/en/2.81/addons/rigging/rigify.html)
 
-[Blenderartist thread](Rigify_http:__blenderartists.org_forum_showthread.php?200371-Rigify-Auto-rigging-system-new-and-improved)
+[Blenderartist thread](http://blenderartists.org/forum/showthread.php?200371-Rigify-Auto-rigging-system-new-and-improved)
 
 First we must make sure that the Rigify add-on is enabled. It is bundled with Blender and is found in the Rigging category.
 

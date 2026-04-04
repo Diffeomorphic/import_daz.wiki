@@ -1,5 +1,5 @@
 ## Save Favorite Morphs ##
-You can save a file with favorite morphs that you load often to different characters, and then import all morphs listed in the file. This is particularly useful in connection with [Easy Import](Setup_Morphs_Setup_Morphs_https:__diffeomorphic.blogspot.com_p_import-into-blender-version-16.html), which imports a character and performs all the common operations, including loading morphs, in one click. For more information about this, see [Favorite Morphs and Easy Import](https://diffeomorphic.blogspot.com/2021/05/morph-presets-and-easy-import.html).
+You can save a file with favorite morphs that you load often to different characters, and then import all morphs listed in the file. This is particularly useful in connection with [Easy Import](https://diffeomorphic.blogspot.com/p/import-into-blender-version-16.html), which imports a character and performs all the common operations, including loading morphs, in one click. For more information about this, see [Favorite Morphs and Easy Import](https://diffeomorphic.blogspot.com/2021/05/morph-presets-and-easy-import.html).
 
 ![save-favo.png](images/2932493783-save-favo.png)
 

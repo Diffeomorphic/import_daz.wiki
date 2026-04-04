@@ -1,5 +1,5 @@
 ## Import Visemes ##
-Visemes work in the same way as [Face Units](Setup_Morphs_Setup_Morphs_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Setup_Morphs_Import_Units).
+Visemes work in the same way as [Face Units](Setup_Morphs_Import_Units).
 
 ![aa-f.png](images/3710477641-aa-f.png)
 

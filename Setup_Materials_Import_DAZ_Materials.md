@@ -8,7 +8,7 @@ Here we have Genesis 8.1 Female with the default skin. We want to import new mat
 
 ![select-material.png](images/4089725110-select-material.png)
 
-The Material Method and Viewport Color options are the same as the [Import DAZ](Setup_Materials_Setup_Materials_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Import_Import_DAZ) tool. The remaining options are
+The Material Method and Viewport Color options are the same as the [Import DAZ](Import_Import_DAZ_Manually) tool. The remaining options are
 
 * Replace Slots: Replace existing material slots with first materials.
 * Match Names : Replace materials based on material name instead of material index.

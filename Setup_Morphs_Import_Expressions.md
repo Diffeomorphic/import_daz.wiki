@@ -1,5 +1,5 @@
 ## Import Expressions ##
-Expressions work in the same way as [Face Units](Setup_Morphs_Setup_Morphs_Import_Units).
+Expressions work in the same way as [Face Units](Setup_Morphs_Import_Units).
 
 ![import-expr.png](images/840069140-import-expr.png)
 

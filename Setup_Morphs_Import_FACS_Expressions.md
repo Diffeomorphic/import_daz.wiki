@@ -1,5 +1,5 @@
 ## Import FACS Expressions ##
-Importing FACS Expressions works in the same way as [Face Units](Setup_Morphs_Setup_Morphs_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Setup_Morphs_Import_Units).
+Importing FACS Expressions works in the same way as [Face Units](Setup_Morphs_Import_Units).
 
 ![facs-expr.png](images/3781397465-facs-expr.png)
 

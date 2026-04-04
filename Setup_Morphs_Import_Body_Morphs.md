@@ -1,5 +1,5 @@
 ## Import Body Morphs ##
-Importing Body Morphs works in the same way as [Face Units](Setup_Morphs_Setup_Morphs_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Setup_Morphs_Import_Units).
+Importing Body Morphs works in the same way as [Face Units](Setup_Morphs_Import_Units).
 
 Body morphs are morphs which involve the body rather than face. Note the difference between a body  morph (bones driven by rig properties) and a pose (bone rotations loaded from a file). The interface works in the same way as Face Units.
 
@@ -15,7 +15,7 @@ A drawback of loading pose morphs is that we can no longer pose the affected bon
 
 ![fist.png](images/62751998-fist.png)
  
-However, we can pose the finger bones on top of the pose morph, using the [Make All Bones Posable](Setup_Morphs_Setup_Morphs_.._Finishing_Make_All_Bones_Posable) tool in the Finishing section. 
+However, we can pose the finger bones on top of the pose morph, using the [Make All Bones Posable](Setup_Morphs_.._Finishing_Make_All_Bones_Posable) tool in the Finishing section. 
 
 ![fist2.png](images/2176753888-fist2.png)
 

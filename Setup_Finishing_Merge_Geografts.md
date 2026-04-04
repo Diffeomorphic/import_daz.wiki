@@ -1,6 +1,6 @@
 ## Merge Geografts ##
 
-The idea is to remove the body vertices hidden by the piece of anatomy, and to merge common vertices at the boundary and create a single seamless mesh from the two original meshes. Note that merging anatomy changes vertex numbers. Hence will not be possible to import morphs afterwards, neither to the geograft nor to the body mesh. It is a good idea to save the blend file before merging geografts. More on [Geografts and Shells](Setup_Finishing_Setup_Finishing_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Setup_Finishing_Geografts_And_Shells).
+The idea is to remove the body vertices hidden by the piece of anatomy, and to merge common vertices at the boundary and create a single seamless mesh from the two original meshes. Note that merging anatomy changes vertex numbers. Hence will not be possible to import morphs afterwards, neither to the geograft nor to the body mesh. It is a good idea to save the blend file before merging geografts. More on [Geografts and Shells](Setup_Finishing_Geografts_And_Shells).
 
 It is possible to merge multiple geografts, but only if all of them are merged at once. Select all geografts to merge, make the body the active mesh. Again, this is because merging relies on vertex numbers. If the body mesh has been changed in some way, either by merging other geografts or by some other kind of editing, vertex numbers have changed and the body vertices can no longer be identified.
 
@@ -11,7 +11,7 @@ Here the three geografts are selected, and the character mesh is the active one.
 ![options.png](images/3563293085-options.png)
 
 * Geometry Nodes (Experimental): Merge geografts with geometry nodes instead of destructively changing the mesh.
-* Add Vertex Table: Add extra information that makes it possible to load morphs even after geografts have been merged, cf. [this blog post](Setup_Finishing_Setup_Finishing_https:__diffeomorphic.blogspot.com_2021_07_adding-morphs-after-lashes-and.html). This feature can be disabled because it may lead to performance issues.
+* Add Vertex Table: Add extra information that makes it possible to load morphs even after geografts have been merged, cf. [this blog post](https://diffeomorphic.blogspot.com/2021/07/adding-morphs-after-lashes-and.html). This feature can be disabled because it may lead to performance issues.
 * Fix UV Tiles: Move geograft UVs to tiles based on texture names.
 * Merge UV Layers: Combine the geograft render UV layer with the body render UV layer.
 * Allow Overlap: Also merge overlapping UV layers.\nCan destroy UV assignment.
@@ -27,7 +27,7 @@ And the geograft materials have been added to the materials of the body mesh.
 
 ### Fix UV Tiles ###
 
-The UV coordinates for the Genesis characters are arranged in tiles: face on the first tile (1001), torso on the second tile (1002), legs on the third, etc. Many geografts are placed on the first layer, even if they are to be merged with the torso and therefore should be placed on the second. This does not normally affect rendering because textures are repeated to the next tiles, but will be a problem if we make [UDIM materials](Setup_Finishing_Setup_Finishing_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Setup_Finishing_UDIM_Support).
+The UV coordinates for the Genesis characters are arranged in tiles: face on the first tile (1001), torso on the second tile (1002), legs on the third, etc. Many geografts are placed on the first layer, even if they are to be merged with the torso and therefore should be placed on the second. This does not normally affect rendering because textures are repeated to the next tiles, but will be a problem if we make [UDIM materials](Setup_Finishing_UDIM_Support).
 
 ![original-uvs.png](images/2412007264-original-uvs.png)
 
@@ -45,7 +45,7 @@ The base mesh has an UV layer called Base Female, but the background UV layers o
 
 ![new-uv-names.png](images/2279452455-new-uv-names.png)
 
-After merging all geografts with Merge UV Layers enabled there is a single UV layer for the body textures and two layers for the shells. If the option was disabled, we can eliminate the extra UV layer manually with the [Merge UV Layers](Setup_Finishing_Setup_Finishing_https:__bitbucket.org_Diffeomorphic_import_daz_wiki_Setup_Finishing_Merge_UV_Layers) tool.
+After merging all geografts with Merge UV Layers enabled there is a single UV layer for the body textures and two layers for the shells. If the option was disabled, we can eliminate the extra UV layer manually with the [Merge UV Layers](Setup_Finishing_Merge_UV_Layers) tool.
 
 **LAST UDIM TILE** by Alessandro
 

@@ -30,9 +30,9 @@ For more information about high-resolution meshes and the multires modifier, see
 
 For more about simulations, see
 
-[dForce simulations](Global_Global_https:__diffeomorphic.blogspot.com_2021_04_dforce-simulations.html)
+[dForce simulations](https://diffeomorphic.blogspot.com/2021/04/dforce-simulations.html)
 
-[Simulations moved](Global_Global_https:__diffeomorphic.blogspot.com_2021_04_simulations-moved.html)
+[Simulations moved](https://diffeomorphic.blogspot.com/2021/04/simulations-moved.html)
 
 **SHELL METHOD** note by Alessandro
 

@@ -21,15 +21,15 @@
 * Strip Category: Strip category from the beginning of morph names.
 * Load To Modified Meshes: Load morphs to meshes that have been modified by merging geografts or lashes. Warning: can give incorrect shapekeys if meshes have been modified in edit mode
 
-For an explanation of the sliders (raw morph values) and the final morph values, see [On raw and final slider values](Global_Global_https:__diffeomorphic.blogspot.com_2021_05_on-raw-and-final-slider-values.html).
+For an explanation of the sliders (raw morph values) and the final morph values, see [On raw and final slider values](https://diffeomorphic.blogspot.com/2021/05/on-raw-and-final-slider-values.html).
 
-Loading morphs to modified meshes is discussed in [Adding morphs after lashes and geografts have been merged](Global_Global_https:__diffeomorphic.blogspot.com_2021_07_adding-morphs-after-lashes-and.html).
+Loading morphs to modified meshes is discussed in [Adding morphs after lashes and geografts have been merged](https://diffeomorphic.blogspot.com/2021/07/adding-morphs-after-lashes-and.html).
 
 The following posts discuss morphing armatures (ERC morphs):
 
-[Morphing Armatures](Global_Global_https:__diffeomorphic.blogspot.com_2021_09_morphing-armatures.html)
+[Morphing Armatures](https://diffeomorphic.blogspot.com/2021/09/morphing-armatures.html)
 
-[Morphing Armatures and Rendering](Global_Global_https:__diffeomorphic.blogspot.com_2021_11_morphing-armatures-and-rendering.html)
+[Morphing Armatures and Rendering](https://diffeomorphic.blogspot.com/2021/11/morphing-armatures-and-rendering.html)
 
 **OPTIMIZE JCMs AND FLEXIONS** by Alessandro
 

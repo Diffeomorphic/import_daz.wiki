@@ -1,7 +1,7 @@
 ## Simulation ##
 
-Many modern clothes use [dForce](https:__www.daz3d.com_forums_discussion_203081_dforce-start-here), which simulates draping and movement of garments in DAZ Studio. The corresponding feature in Blender is cloth simulation, which has been considerably improved in Blender 2.90.The DAZ Importer offers some basic tools for importing dForce simulations. However, these tools can only be the first step in setting up a simulation in Blender, because the simulations engines in DAZ Studio and Blender are different.
-Simulation support has been discussed in the blog posts on [dForce simulations](https:__diffeomorphic.blogspot.com_2021_04_dforce-simulations.html) and [Simulations moved](https://diffeomorphic.blogspot.com/2021/04/simulations-moved.html).
+Many modern clothes use [dForce](https://www.daz3d.com/forums/discussion/203081/dforce-start-here), which simulates draping and movement of garments in DAZ Studio. The corresponding feature in Blender is cloth simulation, which has been considerably improved in Blender 2.90.The DAZ Importer offers some basic tools for importing dForce simulations. However, these tools can only be the first step in setting up a simulation in Blender, because the simulations engines in DAZ Studio and Blender are different.
+Simulation support has been discussed in the blog posts on [dForce simulations](https://diffeomorphic.blogspot.com/2021/04/dforce-simulations.html) and [Simulations moved](https://diffeomorphic.blogspot.com/2021/04/simulations-moved.html).
 
 ![panel.png](images/942980160-panel.png)
  
