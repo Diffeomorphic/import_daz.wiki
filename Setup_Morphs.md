@@ -13,7 +13,7 @@
 
 [** Standard Morphs **](Setup_Standard_Morphs)
 
-[** Morphing Armatures **](Setup_Morphs_Morphing_Armatures)
+[** Morphing Armatures **](Morphing_Armatures)
 
 
 **BODY MORPHS VS IK.** by Alessandro.

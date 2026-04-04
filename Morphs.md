@@ -10,8 +10,8 @@
 * Set Keys: Set keys for all selected morphs of any type at current frame.
 * Unset Keys: Remove keys from all selected morphs of any type at current frame.
 * Clear morphs: Set all selected morphs of any type to zero. Does not affect integer properties.
-* [Morph Armature](https://bitbucket.org/Diffeomorphic/import_daz/wiki/Morphs/Morphing%20Armatures): Update a morphing armature.
-* [Auto Morph Armatures](https://bitbucket.org/Diffeomorphic/import_daz/wiki/Morphs/Morphing%20Armatures): Automatically update morphing armatures on frame change.
+* [Morph Armature](Morphing_Armatures): Update a morphing armature.
+* [Auto Morph Armatures](Morphing_Armatures): Automatically update morphing armatures on frame change.
 
 If we disable drivers, the Morphs panel only contains a single button that let us enable them again.
 
@@ -82,10 +82,6 @@ Note that the these buttons only affect custom morphs in this category, the cate
 **FACECAP AND LIVELINK MOCAPS** by Alessandro
 
 Please note that with FACS we can load facecap and livelink animations to the figure. Differently from daz studio, with diffeomorphic we can use FACS for G3 G8 too, other than G8.1 G9. Also finally there's a free application to create livelink mocaps from camera footage so we don't need an iphone anymore. Thanks to @wolf359 of the daz forum for pointing that out.
-
-**update.** In version 1.7.3 and above livelink and facecap have been moved to the bvh module so you need to install that as well.
-
-https://bitbucket.org/Diffeomorphic/retarget_bvh/downloads/
 
 ![facs.jpg](images/1136452463-facs.jpg)
 
