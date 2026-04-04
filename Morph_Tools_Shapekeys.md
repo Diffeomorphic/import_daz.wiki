@@ -4,7 +4,7 @@
 
 * [Convert Morphs To Shapekeys](Morph_Tools_Shapekeys_Convert_Morphs_To_Shapekeys): Convert selected morphs to shapekeys. All morphs are converted when called from script.
 * [Transfer Animation To Shapekeys](Morph_Tools_Shapekeys_Transfer_Animation_To_Shapekeys): Transfer the armature action to actions for shapekeys. From active armature to selected meshes. Transferred morph F-curves are removed from the armature action.
-* [Transfer Mesh To Shapekeys](Morph_Tools_Shapekeys_Transfer_Mesh_To_Shapekeys): Transfer selected mesh to active shapekey.
+* [Transfer Mesh To Shapekeys](Morph_Tools_Shapekeys_Transfer_Mesh_To_Shapekey): Transfer selected mesh to active shapekey.
 * [Remove Shapekeys](Morph_Tools_Shapekeys_Remove_Shapekeys): Remove shapekeys and drivers from active mesh.
 * [Apply All Shapekeys](Morph_Tools_Shapekeys_Apply_All_Shapekeys): Apply all shapekeys to selected meshes.
 * [Mix Shapekeys](Morph_Tools_Shapekeys_Mix_Shapekeys): Mix shapekeys.

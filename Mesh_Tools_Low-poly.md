@@ -1,6 +1,6 @@
 ## Low-Poly ##
 
-![![lowpoly.png](images/2055417427-lowpoly.png)](images/58236947-lowpoly.png)
+![lowpoly.png](images/2055417427-lowpoly.png)]
 
 Assets from Daz Studio are usually awesome, but they often have a high polygon count. This can give problems with performance. Often it is possible to reduce the polygon count with little effect on the final renders. This is where the Low-poly Versions section at the bottom of the Setup panel comes in.The low-poly mesh can have several uses, e.g. to speed up posing speed. The idea is to hide all the original meshes while posing for maximum speed, and then hide the low-poly mesh and unhide the original meshes when rendering.
 
