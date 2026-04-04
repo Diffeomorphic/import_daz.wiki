@@ -1,3 +1,3 @@
 ## Export DAZ Figure ##
 
-See the blog post [Exporting a DAZ Figure, Redux](Export_Features_Export_https:__diffeomorphic.blogspot.com_2024_01_exporting-daz-figure-redux.html).
+See the blog post [Exporting a DAZ Figure, Redux](https://diffeomorphic.blogspot.com/2024/01/exporting-daz-figure-redux.html).

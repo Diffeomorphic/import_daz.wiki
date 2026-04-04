@@ -15,4 +15,4 @@ Facial mocap animations can be made with FaceCap (iOS facial capture app for dev
 * Lower Neck: Fraction of head rotation that affects lower neck.        
 * Abdomen: Fraction of head rotation that affects abdomen.
 
-See also the post on [FaceCap Test](FACS_Features_FACS_https:__diffeomorphic.blogspot.com_2021_02_facecap-test.html).
+See also the post on [FaceCap Test](https://diffeomorphic.blogspot.com/2021/02/facecap-test.html).

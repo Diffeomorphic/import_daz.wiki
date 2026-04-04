@@ -1,6 +1,6 @@
 ## Import Moho ##
 
-Moho is a format for lipsync animations. Moho files can be created with Papagayo which can be downloaded from [https://www.lostmarble.com/papagayo/](FACS_Features_FACS_https:__www.lostmarble.com_papagayo_). Moho animations can be imported to either visemes or FACS.
+Moho is a format for lipsync animations. Moho files can be created with Papagayo which can be downloaded from [https://www.lostmarble.com/papagayo/](https://www.lostmarble.com/papagayo/). Moho animations can be imported to either visemes or FACS.
 
 ![import moho.png](images/1258136110-import_moho.png)
 

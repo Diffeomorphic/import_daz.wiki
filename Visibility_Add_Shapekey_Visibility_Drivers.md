@@ -1,6 +1,6 @@
 ## Add Shapekey Visibility Drivers ##
 
-The purpose of this tool is to connect certain shapekey values to the visibility of some clothes, so the shapekeys are turned off when the piece of clothing is visible. In order for this tool to work we must already have [added visibility drivers](Visibility_Features_Visibility_Add_Visibility_Drivers).
+The purpose of this tool is to connect certain shapekey values to the visibility of some clothes, so the shapekeys are turned off when the piece of clothing is visible. In order for this tool to work we must already have [added visibility drivers](Visibility_Add_Visibility_Drivers).
 
 ![drive nipples.png](images/2771012936-drive_nipples.png)
 

@@ -42,7 +42,7 @@ Objects that have dForce simulations enabled in DAZ Studio often have a vertex g
 * Collision Collection: Collection used for collision objects in the cloth simulation.
     * New: Create a new collection and add all non-cloth objects that are visible to simulation to it.
     * None: Don't use collision.
-    * Collections: Use the chosen collection for collision objects. This is useful if we have created a [deflection object](Simulation_Features_Simulation_Make_Deflection) that we want to use for collisions.
+    * Collections: Use the chosen collection for collision objects. This is useful if we have created a [deflection object](Simulation_Make_Deflection) that we want to use for collisions.
 
 ![cloth collection.png](images/3096214692-cloth_collection.png)
 

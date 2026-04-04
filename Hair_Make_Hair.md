@@ -1,6 +1,6 @@
 ## Make Hair ##
 
-This is the main tool for converting mesh hair to hair curves. The same tool works for sheet hair, polyline hair, and strand-based hair. For documentation on converting mesh hair to particle hair relevant to Blender 3.x and before, see [Make Particle Hair](Hair_Features_Hair_Make_Particle_Hair).
+This is the main tool for converting mesh hair to hair curves. The same tool works for sheet hair, polyline hair, and strand-based hair. For documentation on converting mesh hair to particle hair relevant to Blender 3.x and before, see [Make Particle Hair](Hair_Make_Particle_Hair).
 
 ![make hair.png](images/551906975-make_hair.png)
  

@@ -1,6 +1,6 @@
 ## Select Chains ##
 
-This tool selects the bones that makes up chains. This is useful e.g. to [Connect Bone Chains](Rigging Tools_Chains_Features_Rigging Tools_Chains_Connect_Bone_Chains).
+This tool selects the bones that makes up chains. This is useful e.g. to [Connect Bone Chains](Rigging_Tools_Chains_Connect_Bone_Chains).
 
 ![select-chain-options.png](images/2407272578-select-chain-options.png)
 

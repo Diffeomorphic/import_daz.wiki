@@ -1,10 +1,10 @@
 ## Create Metarig ##
 
-The conversion to Rigify can be broken up in two steps: Create Metarig and [Rigify Metarig](Rigify_Features_Rigify_Rigify_Metarig). This allows us to modify the metarig before the final conversion step.
+The conversion to Rigify can be broken up in two steps: Create Metarig and [Rigify Metarig](Rigify_Rigify_Metarig). This allows us to modify the metarig before the final conversion step.
 
 ![create-metarig-options.png](images/3511189302-create-metarig-options.png)
 
-With the DAZ rig selected, press Create Metarig. The options are the same as the [Convert To Rigify](Rigify_Features_Rigify_Convert_To_Rigify) options.
+With the DAZ rig selected, press Create Metarig. The options are the same as the [Convert To Rigify](Rigify_Convert_To_Rigify) options.
 
 * Finger IK: Generate IK controls for fingers. Finger morphs will be removed.
 * Tongue IK: Generate IK controls for tongue. Tongue morphs will be removed.

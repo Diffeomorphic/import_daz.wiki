@@ -4,7 +4,7 @@ The MHX rig was originally developed by myself when I was working on the MakeHum
  
 The MHX Runtime System has been split off as a separate Blender add-on, which is distributed together with the DAZ Importer. There are several reasons for this. People who don't use the MHX rig don't have to enable the MHX RTS, saving some memory and space in the UI panel. More importantly, the BVH Retargeter was also MHX aware, so there were two versions of the same code, which essentially did the same thing but were slightly different. 
 
-[Documentation for the MHX Runtime System.](MHX_Features_MHX_https:__bitbucket.org_Diffeomorphic_mhx_rts_wiki_Home)
+[Documentation for the MHX Runtime System.](https://bitbucket.org/Diffeomorphic/mhx/rts/wiki/Home)
 
 ![conv-mhx.png](images/1648154082-conv-mhx.png)
 
@@ -39,7 +39,7 @@ Aiko is now controlled by an MHX rig. It starts out in IK (Inverse Kinematics) m
 
 Face bones carry over to the new rig, so it is still possible to do facial posing in the Face Units, Expressions and Visemes panels. Expressions can be tweaked with the face bones on the Face layer (armature layer 9), provided that the Make All Bones Poseable was invoked before the rig was converted to MHX. If the face bones are not poseable, the Face layer is empty.
 
-When an MHX rig is selected, the MHX RTS tab contains controls that are useful for posing it. See the [Documentation for the MHX Runtime System](MHX_Features_MHX_https:__bitbucket.org_Diffeomorphic_mhx_rts_wiki_Home) for more details.
+When an MHX rig is selected, the MHX RTS tab contains controls that are useful for posing it. See the [Documentation for the MHX Runtime System](https://bitbucket.org/Diffeomorphic/mhx/rts/wiki/Home) for more details.
 
 **IK FIX. note by Alessandro Padovani.**
 

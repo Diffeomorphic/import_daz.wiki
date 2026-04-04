@@ -12,4 +12,4 @@ Use the Add Push tool to add a Push shapekey which moves vertices in the normal 
 
 Crank up the value a bit. The value 1.0 corresponds to moving the mesh 1.0 cm along the vertex normals, so in this case we pushed the top out 5.9 mm from the body. The problem with skin poking through has been reduced.
 
-Another way to keep the clothes outside the body is the [Add Shrinkwrap tool](Mesh Tools_Low-poly_Features_Mesh Tools_Low-poly_.._Visibility_Add_Shrinkwrap), which was introduced in Daz Importer 1.5.1. It can be found in the [Visibility section](../Visibility). Here is a comparison:
+Another way to keep the clothes outside the body is the [Add Shrinkwrap tool](Visibility_Add_Shrinkwrap), which was introduced in Daz Importer 1.5.1. It can be found in the [Visibility section](Visibility). Here is a comparison:

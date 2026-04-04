@@ -17,7 +17,7 @@ The creation of the deflection mesh relies on vertex numbers, so if those have b
 
 ![deflection coll.png](images/1037468620-deflection_coll.png)
 
-The deflection object is added to a separate collection. That can be used when making a [dForce Simulation](Simulation_Features_Simulation_._Make_dForce_Simulation).
+The deflection object is added to a separate collection. That can be used when making a [dForce Simulation](Simulation_._Make_dForce_Simulation).
 
 ![use def coll.png](images/1387729136-use_def_coll.png)
 

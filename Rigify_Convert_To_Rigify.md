@@ -1,9 +1,9 @@
 ## Convert to Rigify ##
 DAZ characters can also be rerigged with the popular Rigify add-on by Nathan Vegdahl and others. Links to documentation about Rigify in general:
 
-[Official Rigify documentation](Rigify_Features_Rigify_https:__docs.blender.org_manual_en_2.81_addons_rigging_rigify.html)
+[Official Rigify documentation](Rigify_https:__docs.blender.org_manual_en_2.81_addons_rigging_rigify.html)
 
-[Blenderartist thread](Rigify_Features_Rigify_http:__blenderartists.org_forum_showthread.php?200371-Rigify-Auto-rigging-system-new-and-improved)
+[Blenderartist thread](Rigify_http:__blenderartists.org_forum_showthread.php?200371-Rigify-Auto-rigging-system-new-and-improved)
 
 First we must make sure that the Rigify add-on is enabled. It is bundled with Blender and is found in the Rigging category.
 
@@ -51,7 +51,7 @@ The face bones are found on the Face (detail) layer (bone layer 2) in the rigifi
 
 ![rigi-gaze.png](images/3511635757-rigi-gaze.png)
 
-The gaze bones are the same as [the MHX rig gaze bone](Rigify_Features_Rigify_Convert_To_MHX). They are controlled by the Gaze properties in the DAZ Rigify Properties panel.
+The gaze bones are the same as [the MHX rig gaze bone](Rigify_Convert_To_MHX). They are controlled by the Gaze properties in the DAZ Rigify Properties panel.
 
 ![metarig.png](images/3026541409-metarig.png)
  

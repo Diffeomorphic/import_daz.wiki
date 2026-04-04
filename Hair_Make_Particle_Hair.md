@@ -1,7 +1,7 @@
 ## Make Particle Hair ##
 
 For documentation on converting mesh hair to particle hair relevant to Blender 3.x and before, see
-[Make Particle Hair](Hair_Features_Hair_Make_Particle&20Hair).
+[Make Particle Hair](Hair_Make_Particle&20Hair).
 
 This is the main tool for converting mesh hair to particle hair. The same tool works for sheet hair, polyline hair, and strand-based hair.
 

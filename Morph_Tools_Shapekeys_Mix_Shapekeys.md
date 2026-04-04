@@ -1,5 +1,5 @@
 ## Mix Shapekeys ##
-Update in version 1.6.2. With [the new morph system](Morph Tools_Shapekeys_Features_Morph Tools_Shapekeys_https:__diffeomorphic.blogspot.com_2021_03_new-morph-system.html) suggested by Engetuduoiti it is no longer necessary to mix shapekeys. The web of drivers automatically drive both the body and geograft morphs correctly. Since this tool is quite complex to use and not necessary for normal use, it has been moved to the Advanced Morphs section.
+Update in version 1.6.2. With [the new morph system](https://diffeomorphic.blogspot.com/2021/03/new-morph-system.html) suggested by Engetuduoiti it is no longer necessary to mix shapekeys. The web of drivers automatically drive both the body and geograft morphs correctly. Since this tool is quite complex to use and not necessary for normal use, it has been moved to the Advanced Morphs section.
  
 Sometimes two shapekeys in a merged mesh are really supposed to be a single one. Consider e.g. the New Genitalia for Victoria 8. Both the genitals and the body have morphs for opening the anus.
 

@@ -1,6 +1,6 @@
 ## Copy Attributes ##
 
-The DAZ Importer stores the original vertex numbers, material groups and polygon groups as custom attributes when a mesh is imported. However, often we don't need this extra information, and it is removed by [Finalize Meshes](Mesh Tools_Attributes_Features_Mesh Tools_Attributes_.._.._.._Setup_Finishing_Finalize Meshes) tool. If we want to restore the attributes, we can import a second figure with the same topology and copy the attributes from that.
+The DAZ Importer stores the original vertex numbers, material groups and polygon groups as custom attributes when a mesh is imported. However, often we don't need this extra information, and it is removed by [Finalize Meshes](Setup_Finishing_Finalize Meshes) tool. If we want to restore the attributes, we can import a second figure with the same topology and copy the attributes from that.
 
 ![trg-attr.png](images/4036583213-trg-attr.png)
 

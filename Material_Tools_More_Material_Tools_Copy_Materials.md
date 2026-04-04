@@ -9,7 +9,7 @@ This  tool copies materials from the active mesh to the other selected meshes.
 
 ![materials-copied.png](images/2303447600-materials-copied.png)
 
-It is useful to copy materials from [palettes](Material Tools_More Material Tools_Features_Material Tools_More Material Tools_.._Edit_Material_Make_Palette) to other meshes. Here we copied materials from a dark skin palette to a character with pale skin.
+It is useful to copy materials from [palettes](Material Tools_More_Material_Tools_Edit_Material_Make_Palette) to other meshes. Here we copied materials from a dark skin palette to a character with pale skin.
 
 ![no-torso.png](images/3393987738-no-torso.png)
 

@@ -25,6 +25,6 @@ If the Selected option is enabled, the other options are not available.
 
 ![selected-options.png](images/1555787254-selected-options.png)
 
-Connecting chains can also be useful for other types of figures. Here is a hair rig where all bones in the chains have been selected with the [Select Chains](Rigging Tools_Chains_Features_Rigging Tools_Chains_Select_Chains) tool. This illustrates what the Align Last Bone option does.
+Connecting chains can also be useful for other types of figures. Here is a hair rig where all bones in the chains have been selected with the [Select Chains](Rigging_Tools_Chains_Select_Chains) tool. This illustrates what the Align Last Bone option does.
 
 ![align.png](images/2716261438-align.png)

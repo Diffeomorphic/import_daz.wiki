@@ -8,6 +8,6 @@ Here we have a object that contains multiple chains. The vendor has named the bo
 
 ![matching.png](https://bitbucket.org/repo/8RzgE7z/images/4013036977-matching.png)
 
-The first link in all five chains are selected. We can now e.g. [Add IK Goals](Rigging_Setup_Features_Rigging_Setup_Add_IK_Goals) to all chains.
+The first link in all five chains are selected. We can now e.g. [Add IK Goals](Rigging_Setup_Add_IK_Goals) to all chains.
 
 ![ikgoals.png](https://bitbucket.org/repo/8RzgE7z/images/3748856175-ikgoals.png)
