@@ -25,4 +25,4 @@ For target: (type=Armature, name="Aiko 8", property=rEyelidLowerInner:Loc:1:01, 
 SyntaxError: invalid syntax
 ```
 
-A safe way to remove morphs is to [Remove All Drivers](Morph Tools_Drivers_Remove_All_Drivers) with Remove Properties enabled, and then import the morphs that we want to keep again.
+A safe way to remove morphs is to [Remove All Drivers](Morph_Tools_Drivers_Remove_All_Drivers) with Remove Properties enabled, and then import the morphs that we want to keep again.
