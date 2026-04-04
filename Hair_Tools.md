@@ -20,7 +20,7 @@
 
 ![select-hairs.png](images/727542446-select-hairs.png)
 
-* [Print Statistics](Low-poly_Print_Statistics): For each selected mesh, print the number of vertices, edges, and faces in the terminal window. This is the same tool as in the Low-Poly Section.
+* [Print Statistics](Print_Statistics): For each selected mesh, print the number of vertices, edges, and faces in the terminal window. This is the same tool as in the Low-Poly Section.
 * [Select Strands By Size](Hair_Select_Strands_By_Size): Select strands by the number of vertices.
 * [Select Strands By Width](Hair_Select_Strands_By_Width): Select strands no wider than threshold.
 * [Select Random Strands](Hair_Select_Random_Strands): Select a certain fraction of mesh hair strands in edit mode.

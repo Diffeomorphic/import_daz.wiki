@@ -2,7 +2,7 @@
 
 The Export Tools feature contains some tools for creating pose presets and other assets that can be used in DAZ Studio. 
 
-![panel.png](https://bitbucket.org/repo/BegE6Kj/images/242933213-panel.png)
+![panel.png](images/242933213-panel.png)
 
 * [Save Pose Preset](Export_Save_Pose_Preset): Save the active action as a pose preset,\nto be used in DAZ Studio.
 * [Save Morph Presets](Export_Save_Morph_Presets): Save selected shapekeys as morph presets.
