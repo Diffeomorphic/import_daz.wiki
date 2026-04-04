@@ -81,7 +81,7 @@ The DAZ Importer is a Blender add-on for importing native DAZ Studio files (*.du
 * Scripting Documentation
     * [DAZ Importer Functions](Scripting_DAZ_Importer_Functions)
     * [DAZ Importer Operators](Scripting_DAZ_Importer_Operators)
-    * [Sample Scripts](https://bitbucket.org/Diffeomorphic/daz-importer-scripts/)
+    * [Sample Scripts](https://github.com/Diffeomorphic/daz_importer_scripts)
 
 
 #### [License information](License_information) ####
