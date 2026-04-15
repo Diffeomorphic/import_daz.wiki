@@ -8,7 +8,6 @@ In the File menu four new entries are created.
 
 * Mesh Stat: Display a popup window with mesh statistics.
 * Export Blender: Export a .dbz file which contains the worldspace locations of vertices and bones.
-* Export HD to Blender: Export a .dbz file which also contains high-definition data, which can be useful for baking normal maps in Blender.
 * Save Root Paths: Saves the DAZ root paths for use in Blender.
 
 ![menu-items.png](images/12777683-menu-items.png)

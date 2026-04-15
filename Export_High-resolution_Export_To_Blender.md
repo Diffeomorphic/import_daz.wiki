@@ -1,6 +1,20 @@
 ## High-resolution Export To Blender ##
 
-Many DAZ meshes come in high resolution. Such HD (high definition or high density) meshes can be exported with the Export HD to Blender script. The ordinary Export To Blender script ignores the HD information, because it increases the export time and file size by orders of magnitude, and for many purposes the meshes at base resolution suffice. However, for some characters the HD information is useful. The Export HD To Blender is an alternative dbz exporer which includes the HD information.
+Many DAZ meshes come in high resolution. Such HD (high definition or high density) meshes can also be exported with the Export to Blender script. The HD information is ignored by default, because it increases the export time and file size by orders of magnitude, and for many purposes the meshes at base resolution suffice. However, for some characters the HD information is useful.
+
+![](images/1001-dbz export.png)
+
+* Export HD: Enable export of HD meshes.
+* HD Convention: Many HD character have names that end with "HD". If the HD convention is enabled, the HD data is only exported for meshes whose names end with "HD".
+* Export HD UVs: Include the HD UV coordinates in the dbz file. This is necessary for true HD meshes (where no multires modifier is added in Blender). It is also necessary if you intend to bake the HD information to normal or displacement maps.
+* Default Location: The dbz file is saved in the same directory as the duf file, with the same name but with the file extension dbz. This is where the Blender add-on looks for it.
+
+If the last option is disabled, a file selector appears and suggests the name of the dbz file. 
+
+![file select.png](images/4236511357-file_select.png)
+
+Note that if you already have exported a dbz file with HD data disabled, that file is overwritten. There can only be one dbz file for each scene.
+
 For more about HD export, see the blog posts on
 
 [High resolution meshes](http://diffeomorphic.blogspot.com/2020/09/high-resolution-meshes.html)
@@ -13,19 +27,10 @@ For more about HD export, see the blog posts on
 
 ![export hd.png](images/1707289699-export_hd.png)
 
-To export the scene with HD meshes, use the Export HD To Blender menu item in the file menu, just below the Export To Blender item.
+If you intend to add a multires modifier to the HD mesh in Blender, the HD UV coordinates are not needed, because the UVs are copied from the mesh at base resolution. To save some time and space, there is an option not to export the HD UVs, but note that to render a true HD mesh in Blender the HD UV coordinates must be exported. This is also necessary if you intend to bake the multires modifier, at least in recent Blender versions. The reason is that the UV vertices are not properly glued together if the UV coordinates are copied from the mesh at base resolution.
 
-![file select.png](images/4236511357-file_select.png)
+![](images/1002-hd uvs.png)
 
-A file selector appears and suggests the name of the dbz file. Note that if you already have exported a dbz file with the ordinary Blender exporter, that file is overwritten. There can only be one dbz file for each scene.
-
-If you intend to add a multires modifier to the HD mesh in Blender, the HD UV coordinates are not needed, because the UVs are copied from the mesh at base resolution. To save some time and space, there is an option not to export the HD UVs, but note that to render a true HD mesh in Blender the HD UV coordinates must be exported.
-
-![export hd uvs.png](images/1132781343-export_hd_uvs.png)
-
-A message box informs us when the export script has finished.
-
-![exported hd.png](images/2029643549-exported_hd.png)
 
 **HD LIMITS.** by Alessandro. Unfortunately the multires modifier in blender has issues, that is, it isn't always capable to unsubdivide the mesh depending on the mesh complexity. Please note that this is a limit in blender, not a bug in the addon. In this case you get an error on import that the importer "can't rebuild subdivisions" for the object. If this happens you have to use the base mesh for the affected object since it can't be imported as multires. Or you can use "true HD", that is, the HD geometry without the multires modifier.
 
