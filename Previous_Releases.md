@@ -12,13 +12,13 @@
 
 DAZ Importer and MHX Runtime System
 
-* [1.6.0](https://www.dropbox.com/s/abda1ext7wbst97/import_daz/mhx_rts_v1_6_0.zip)
-* [1.6.1](https://www.dropbox.com/s/ufps8ip4xqxyqy3/import_daz/mhx_rts_v1_6_1.zip) Last version for blender 2.8 2.9 supporting hidden nodes
-* [1.6.2](https://www.dropbox.com/s/yq8g3biao9xuf3i/import_daz/mhx_rts_v1_6_2.zip)
-* [1.7.0](https://www.dropbox.com/s/vpku2n8dhqmua37/import_daz/mhx_rts_v1_7_0.zip)
-* [1.7.1](https://www.dropbox.com/s/7mj32wh3bnn4rwe/import_daz/mhx_rts_v1_7_1.zip)
-* [1.7.2](https://www.dropbox.com/scl/fi/avm8al0hvr9hcr3lr78xd/import_daz/mhx_rts_v1_7_2.zip?rlkey=ytanxu07xotsozcuhhv1pa7tb)
-* [1.7.3](https://www.dropbox.com/scl/fi/3hdkujzb7yvgqsx226zpz/import_daz/mhx_rts_v1_7_3.zip?rlkey=oqugyrheyn2sma3zmxmxd2m3d). Last version for Blender 2.8 2.9
+* [1.6.0](https://www.dropbox.com/s/abda1ext7wbst97/import_daz_mhx_rts_v1_6_0.zip)
+* [1.6.1](https://www.dropbox.com/s/ufps8ip4xqxyqy3/import_daz_mhx_rts_v1_6_1.zip) Last version for blender 2.8 2.9 supporting hidden nodes
+* [1.6.2](https://www.dropbox.com/s/yq8g3biao9xuf3i/import_daz_mhx_rts_v1_6_2.zip)
+* [1.7.0](https://www.dropbox.com/s/vpku2n8dhqmua37/import_daz_mhx_rts_v1_7_0.zip)
+* [1.7.1](https://www.dropbox.com/s/7mj32wh3bnn4rwe/import_daz_mhx_rts_v1_7_1.zip)
+* [1.7.2](https://www.dropbox.com/scl/fi/avm8al0hvr9hcr3lr78xd/import_daz_mhx_rts_v1_7_2.zip?rlkey=ytanxu07xotsozcuhhv1pa7tb)
+* [1.7.3](https://www.dropbox.com/scl/fi/3hdkujzb7yvgqsx226zpz/import_daz_mhx_rts_v1_7_3.zip?rlkey=oqugyrheyn2sma3zmxmxd2m3d). Last version for Blender 2.8 2.9
 
 DAZ Importer. ([MHX Runtime System released separately](https://bitbucket.org/Diffeomorphic/mhx_rts/wiki/Home))
 
