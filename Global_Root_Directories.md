@@ -6,4 +6,4 @@ The most important setting is the information about the root directories, which 
 
 **About cloud directories.** by Alessandro
 
-Please note that daz deprecated connect in favor of dim, because connect causes issues about duplicated content, so it is not advised to use it anymore. If you have some connect content in your daz library, it is advised to remove it and reinstall with dim.
+Please note that DAZ deprecated connect in favor of dim, because connect causes issues about duplicated content, so it is not advised to use it anymore. If you have some connect content in your daz library, it is advised to remove it and reinstall with dim.
