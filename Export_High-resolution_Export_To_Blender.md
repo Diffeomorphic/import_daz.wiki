@@ -29,7 +29,9 @@ For more about HD export, see the blog posts on
 
 If you intend to add a multires modifier to the HD mesh in Blender, the HD UV coordinates are not needed, because the UVs are copied from the mesh at base resolution. To save some time and space, there is an option not to export the HD UVs, but note that to render a true HD mesh in Blender the HD UV coordinates must be exported. This is also necessary if you intend to bake the multires modifier, at least in recent Blender versions. The reason is that the UV vertices are not properly glued together if the UV coordinates are copied from the mesh at base resolution.
 
-![](images/1002-hd_uvs.png)
+**note.** by Alessandro. This is fixed in version 4.2, it's no more necessary to export HD uvs for baking, only for true HD.
+
+![hd_uvs.png](images/1002-hd_uvs.png)
 
 
 **HD LIMITS.** by Alessandro. Unfortunately the multires modifier in blender has issues, that is, it isn't always capable to unsubdivide the mesh depending on the mesh complexity. Please note that this is a limit in blender, not a bug in the addon. In this case you get an error on import that the importer "can't rebuild subdivisions" for the object. If this happens you have to use the base mesh for the affected object since it can't be imported as multires. Or you can use "true HD", that is, the HD geometry without the multires modifier.
