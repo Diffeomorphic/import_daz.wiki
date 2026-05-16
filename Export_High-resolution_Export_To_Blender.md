@@ -58,6 +58,13 @@ Geografts cause complications with HD export. Before exporting the scene, we mus
 
 **note.** by Alessandro. Please note that setting the geograft subdivision in the geometry editor is only necessary if the geograft is HD, that's rarely the case since most geografts are not. For non-HD geografts the base subdivision is good, and also avoids possible issues since multires can't always unsubdivide correctly.
 
+**note.** by Alessandro. Also it is important to exit the geometry editor before saving the scene, otherwise strange things are saved in the duf file and export doesn't work fine.
+
+steps:
+1. save the scene
+2. enter the geometry editor and export the dbz, do not save the scene here
+3. exit the geometry editor
+
 ### Faster HD Export Script ###
 
 Exporting a HD scene to Blender often takes a long time, because a long of data needs to be exported and the script is written in DAZ Studio's scripting language, which is quite slow. As an alternative we can use the C version of the Export HD script written by Donald Dade. It is bundled with the 1.6 release of the DAZ Importer. To install it, copy the diffeo-HD folder to the DAZ Studio plugin folder, as explained in Content of the Zip file.
