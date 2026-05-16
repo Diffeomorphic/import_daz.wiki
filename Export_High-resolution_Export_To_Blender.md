@@ -11,6 +11,8 @@ Many DAZ meshes come in high resolution. Such HD (high definition or high densit
 
 **note.** by Alessandro. The "export HD" option will export all subdivided meshes as HD, even if they have no HD details. This is where "HD convention" comes to help, so the user can skip subdivided meshes without HD details. That makes the export process faster and also avoids multires propagation errors in blender.
 
+https://diffeomorphic.blogspot.com/2024/08/single-dbz-export-script-and-hd.html
+
 If the last option is disabled, a file selector appears and suggests the name of the dbz file. 
 
 ![file select.png](images/4236511357-file_select.png)
@@ -67,7 +69,3 @@ Select the Diffeomorphic Daz Importer entry at the bottom of the Edit menu, and 
 ![exported-c.png](images/3752497179-exported-c.png)
 
 In this case the export time decreased from 103 seconds to 15 seconds, i.e. almost by a factor of 7. However, you should be aware that the C version does not seem able to handle geografts correctly.
-
-**update.** by Alessandro. HD Convention added to export as HD only figures with the "HD" suffix.
-
-https://diffeomorphic.blogspot.com/2024/08/single-dbz-export-script-and-hd.html
