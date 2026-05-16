@@ -9,6 +9,8 @@ Many DAZ meshes come in high resolution. Such HD (high definition or high densit
 * Export HD UVs: Include the HD UV coordinates in the dbz file. This is necessary for true HD meshes (where no multires modifier is added in Blender). It is also necessary if you intend to bake the HD information to normal or displacement maps.
 * Default Location: The dbz file is saved in the same directory as the duf file, with the same name but with the file extension dbz. This is where the Blender add-on looks for it.
 
+**note.** by Alessandro. The "export HD" option will export all subdivided meshes as HD, even if they have no HD details. This is where "HD convention" comes to help, so the user can skip subdivided meshes without HD details. That makes the export process faster and also avoids multires propagation errors in blender.
+
 If the last option is disabled, a file selector appears and suggests the name of the dbz file. 
 
 ![file select.png](images/4236511357-file_select.png)
