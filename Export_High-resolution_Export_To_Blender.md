@@ -69,3 +69,5 @@ Select the Diffeomorphic Daz Importer entry at the bottom of the Edit menu, and 
 ![exported-c.png](images/3752497179-exported-c.png)
 
 In this case the export time decreased from 103 seconds to 15 seconds, i.e. almost by a factor of 7. However, you should be aware that the C version does not seem able to handle geografts correctly.
+
+**note.** by Alessandro. The C++ exporter by Donald doesn't work with shells and geografts, plus it is not updated it only works with versions 1.6 and 1.7 of the exporter. It is still good to export large environments faster.
