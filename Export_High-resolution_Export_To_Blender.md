@@ -61,7 +61,7 @@ Geografts cause complications with HD export. Before exporting the scene, we mus
 **note.** by Alessandro. Also it is important to exit the geometry editor before saving the scene, otherwise strange things are saved in the duf file and export doesn't work fine.
 
 steps:
-1. save the scene
+1. save the scene duf file
 2. enter the geometry editor and export the dbz, do not save the scene here
 3. exit the geometry editor
 
