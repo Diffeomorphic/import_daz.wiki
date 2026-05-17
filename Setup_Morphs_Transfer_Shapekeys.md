@@ -45,6 +45,8 @@ In the terminal window we can follow how the morphs are transferred. The charact
     *   The morph was imported from a .dsf file.
 
     0   The morph was skipped because only vertices outside the clothing's bounding box are affected.
+
+    X   The morph already exists and is skipped.
  
 After the JCM's have been transferred to the top and skirt, the clothes no longer intersect with the body when Aiko bends forward.
  
