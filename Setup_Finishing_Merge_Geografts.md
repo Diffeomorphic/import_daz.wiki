@@ -55,7 +55,7 @@ Actually we merge udims by material, because most gegrafts use a shell for the g
 
 But this approach fails entirely when the geograft doesn't have a shell, aka DAZ geografts, which are merged on the base layer without a shell, so they have a material by their own, in this case "last udim" is to be used, to place the udim tile last in the uv space.
 
-Note that his is only necessary if we want to paint the udim textures in blender, as rendering will work fine anyway, even without "last udim".
+Note that his is only necessary if we want to paint the udim textures in blender, aka convert to udims. Otherwise rendering will work fine anyway, even without "last udim".
 
 ### Geometry Nodes ###
 
