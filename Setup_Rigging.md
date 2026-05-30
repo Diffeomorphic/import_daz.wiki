@@ -40,6 +40,8 @@ https://bitbucket.org/Diffeomorphic/import_daz/issues/1528/
 
 **note.** From version 4.5 the old IK options are renamed "ik pose" and "ik hint", plus there's a new option "ik poles" which will fix the poles and works fine in most cases with the daz rest pose, if you notice some instability "ik pose" is the safe way to go.
 
+**LOCKS AND LIMITS.** To animate with an IK rig it is best to remove locks and limits from the figure, this is because IK and FK are different as for locks and limits, thus switching IK and FK, or baking IK to FK, may not work fine with limits on. The easy way is to uncheck locks and limits in the global settings, otherwise a tool for locks and limits is also provided in the runtime panel.
+
 **SAVING ANIMATIONS BACK TO DAZ.** When we want to animate in blender to save the animation back to daz, then we have to consider the daz limits, as daz studio animations are FK. The following steps will allow to animate a figure with geografts and save the animation back to daz studio.
 
 steps:
