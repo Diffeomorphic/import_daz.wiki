@@ -1,5 +1,7 @@
 ## Easy Import DAZ ##
 
+**note.** by Alessandro. On top of easy import there's the operator presets where you can choose the default settings for every genesis generation from G1 to G9, so you don't have to go through all these settings manually. But they're there because once your experience grows you may want to customize something.
+
 The Import DAZ tool is a general tool for importing DAZ Studio scenes, but almost always we must perform several more steps before the characters are ready to be posed. It may be difficult to know exactly which tools to use and in what order. The Easy Import DAZ tool is intended to solve these problems. It is further discussed in the blog posts [Easy Import](Import/Import/https://diffeomorphic.blogspot.com/2021/03/easy-import.html) and  [Favorite morphs and easy import](https://diffeomorphic.blogspot.com/2021/05/morph-presets-and-easy-import.html).
 
 ![easy.png](images/2755556049-easy.png)
