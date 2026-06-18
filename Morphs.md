@@ -83,6 +83,8 @@ Note that the these buttons only affect custom morphs in this category, the cate
 
 Please note that with FACS we can load facecap and livelink animations to the figure. Differently from daz studio, with diffeomorphic we can use FACS for G3 G8 too, other than G8.1 G9. Also finally there's a free application to create livelink mocaps from camera footage so we don't need an iphone anymore. Thanks to @wolf359 of the daz forum for pointing that out.
 
+**note.** In version 5.x of the addon this is moved in runtime > facial animation.
+
 ![facs.jpg](images/1136452463-facs.jpg)
 
 https://bitbucket.org/Diffeomorphic/import_daz/issues/1721/facs-and-face-controls-for-g3
