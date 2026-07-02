@@ -57,6 +57,10 @@ But this approach fails entirely when the geograft doesn't have a shell, aka DAZ
 
 Note that his is only necessary if we want to paint the udim textures in blender, aka convert to udims. Otherwise rendering will work fine anyway, even without "last udim".
 
+**update.** From version 5.2 the "last udim tile" option is gone as done automatically.
+
+ref. https://github.com/Diffeomorphic/import_daz/issues/47
+
 ### Geometry Nodes ###
 
 Geometry nodes were introduced in Blender 3.0 and can be used to merge geografts in a non-destructive way. This makes it possible to import new morphs after geografts have been merged. However, it appears that some glitches remain so this option must be considered experimental. Using geometry nodes is of course Blender specific, it is not possible to export them to other application such as game engines.
