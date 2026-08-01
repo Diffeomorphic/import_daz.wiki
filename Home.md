@@ -96,6 +96,6 @@ Unfortunately Blender 3.3 introduces the volumetric bug with iray skins, but thi
 
 https://bitbucket.org/Diffeomorphic/import_daz/issues/1168/
 
-Essentially blender from version 3.3 doesn’t support multiple volumetric materials in the same mesh. This is a new "feature" introduced in blender 3.3 by Brecht Van Lommel and never fixed since. This is also not mentioned in the blender docs though it is a reported and confirmed issue. As a workaround you can merge udims so to have a single skin material, or use the “sss skin” option in the global settings that will use sss instead of volumes, though this way the skin is approximated compared to iray and may require to be fixed by hand.
+Essentially blender from version 3.3 doesn’t support multiple volumetric materials in the same mesh. This is a new "feature" introduced in blender 3.3 by Brecht Van Lommel and never fixed since. This is also not mentioned in the blender docs though it is a reported and confirmed issue. As a workaround you can merge udims so to have a single skin material. Or use the “sss skin” option in the global settings that will use sss instead of volumes, though this way the skin is approximated compared to iray and may require to be fixed by hand.
 
 https://projects.blender.org/blender/blender/issues/101061
