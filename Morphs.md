@@ -101,4 +101,4 @@ In the runtime tab there's also two special type morphs, baked and multipliers. 
 
 Multipliers are introduced in version 5.2 of the addon, these are also used as multipliers for other morphs, but are not part of the baked morphs. This happens when the PA uses external multipliers, that were not detected in previous versions. Usually does not happen with daz original figures.
 
-ref. https://github.com/Diffeomorphic/import_daz/issues/74
+**ref.** https://github.com/Diffeomorphic/import_daz/issues/74
