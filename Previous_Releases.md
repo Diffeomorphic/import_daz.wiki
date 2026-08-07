@@ -29,4 +29,5 @@ DAZ Importer. ([MHX Runtime System released separately](https://bitbucket.org/Di
 * [4.4.0](https://www.dropbox.com/scl/fi/ikl7ewt2vyry4yokmexee/import_daz-4.4.0.zip?rlkey=6icungsgz5e2jf1xrfp4tu6a1)
 * [4.5.0](https://www.dropbox.com/scl/fi/hp422s4cibjtofs0w41v0/import_daz-4.5.0.zip?rlkey=48iudwd2yea9y1vw51hixzxpw)
 * [5.0.0](https://www.dropbox.com/scl/fi/8b5z3cy6kd9pcxeo17bh1/import_daz-5.0.0.zip?rlkey=udvj5mbw4f1psmvrnt8949ed5)
-* [5.1.0](https://www.dropbox.com/scl/fi/xhzuuk8b7ljc9q6e82elh/import_daz-5.1.0.zip?rlkey=dne3g99ooizo6oq5jx3w4owln&st=7jghklqg). Last version for Blender 3 4 5
+* [5.1.0](https://www.dropbox.com/scl/fi/xhzuuk8b7ljc9q6e82elh/import_daz-5.1.0.zip?rlkey=dne3g99ooizo6oq5jx3w4owln&st=7jghklqg)
+* [5.2.0](https://www.dropbox.com/scl/fi/30jlo03jzd5a3fq647efc/import_daz-5.2.0.zip?rlkey=wp2ku7h4c16lq8kabxe62gt8b&st=28l2987m). Last version for Blender 3 4 5
