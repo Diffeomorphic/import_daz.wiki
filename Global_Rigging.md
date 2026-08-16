@@ -19,3 +19,7 @@ For more info, see the blog posts on [DAZ Studio bones](http://diffeomorphic.blo
 The quaternions option is mandatory for ik animation, we can’t animate free joints with euler. It makes no sense to use a ik rig without quaternions it will never work in animation. That is, euler is only good for the daz rig if we animate with fk without a ik rig. Same with limits we have to turn limits off to animate with ik, otherwise snapping doesn’t work. Limits are only good to animate the daz rig with fk without a ik rig.
 
 Please note that in the MHX panel you get limits controls as well. The difference is that the limits in the global settings will or will not import the daz limits at all, while the limits in the MHX panel will switch them on and off.
+
+It is also added a "driver rotation" mode to help avoiding popping during animation. Essentially "native euler" will behave the same as daz studio, while "swing and x twist" should avoid most popping, but driven deformations will be different than daz studio. So it is a trade-off, between best deformations and less popping.
+
+<img width="221" height="346" alt="rigging_new" src="https://github.com/user-attachments/assets/c5692375-58be-43a8-b1ba-bbb08e7433cc" />
