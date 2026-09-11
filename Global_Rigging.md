@@ -20,6 +20,10 @@ The quaternions option is mandatory for ik animation, we can’t animate free jo
 
 Please note that in the MHX panel you get limits controls as well. The difference is that the limits in the global settings will or will not import the daz limits at all, while the limits in the MHX panel will switch them on and off.
 
-It is also added a "driver rotation" mode to help avoiding popping during animation. Essentially "native euler" will behave the same as daz studio, while "swing and x twist" should avoid most popping, but driven deformations will be different than daz studio. So it is a trade-off, between best deformations and less popping.
+It is also added a "driver rotation" mode for quaternions to help avoiding jcm popping during animation. Essentially "native euler" will behave the same as daz studio, while "swing and Y twist" should avoid most popping, but driven deformations will be different than daz studio. So it is a trade-off, between best deformations and less popping.
+
+**update.** In version 5.3 the rotation mode for quaternions is always set to "swing and Y twist", as we discovered this is the intended feature in blender. Daz studio doesn't suffer corrective pops because it always uses eulers, but this way it suffers gimbal locks.
+
+ref. https://github.com/Diffeomorphic/import_daz/issues/85
 
 <img width="221" height="346" alt="rigging_new" src="https://github.com/user-attachments/assets/c5692375-58be-43a8-b1ba-bbb08e7433cc" />
