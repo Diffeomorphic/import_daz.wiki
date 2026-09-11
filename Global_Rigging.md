@@ -22,7 +22,7 @@ Please note that in the MHX panel you get limits controls as well. The differenc
 
 It is also added a "driver rotation" mode for quaternions to help avoiding jcm popping during animation. Essentially "native euler" will behave the same as daz studio, while "swing and Y twist" should avoid most popping, but driven deformations will be different than daz studio. So it is a trade-off, between best deformations and less popping.
 
-**update.** In version 5.3 the rotation mode for quaternions is always set to "swing and Y twist", as we discovered this is the intended feature in blender. Daz studio doesn't suffer corrective pops because it always uses eulers, but this way it suffers gimbal locks.
+**update.** In version 5.3 the rotation mode for quaternions is always set to "swing and Y twist" and the option is removed, as we discovered this is the intended feature in blender. Daz studio doesn't suffer corrective pops because it always uses eulers, but this way it suffers gimbal locks.
 
 ref. https://github.com/Diffeomorphic/import_daz/issues/85
 
