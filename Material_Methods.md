@@ -56,7 +56,7 @@ This option determines the color of the meshes in the viewport. It does not affe
 Here is Aiko imported with different color choices:
 
 
-**MATERIAL METHODS.** by Alessandro
+### MATERIAL METHODS ###
 
 **BSDF.** This will use bsdf nodes to mimic iray as faithful as possible, only works with cycles. You can render with eevee but screen effects and skin materials will not work due to eevee limitations.
 
@@ -82,6 +82,8 @@ https://docs.blender.org/manual/en/3.6/addons/import_export/node_shaders_info.ht
 
 **unused textures.** In the global settings there's "build unused textures", that you can use to import all the daz textures even if not used in the shader. This helps to fix materials by hand if needed. It's most useful with the single principled mode.
 
+**SKIN METHOD**
+
 **sss skin.** In the global settings there's "sss skin (bsdf)", that you can use to force sss for skin materials with the bsdf method, this is faster to render and compatible with eevee, but will mostly require to fix the skin material by hand, it is usually enough to tweak the sss value to get something better.
 
 Please note that eevee can't render volumes as cycles does, so if you use BSDF with eevee you will get a squared approximated volume around the figure. To fix this you can use sss skin.
@@ -90,9 +92,19 @@ Please note that eevee can't render volumes as cycles does, so if you use BSDF w
 
 **alternative sss.** In the global settings there's also "alternative sss" that's a different method you can try, this was contributed by Midnight Arrow.
 
+**update.** From version 5.3 the skin method has been revamped and extended. Now the iray option will use a new sss skin shader for principled.
+
+* iray. Uses a true iray volumetric conversion for BSDF, or a sss approximation (by cosmobot70) close to the iray color for principled.
+* sss. Uses a sss approximation, affects both principled and BSDF.
+* alternative sss. (by Midnight Arrow). uses an alternative sss approximation, affects both principled and BSDF.
+
+ref. https://github.com/Diffeomorphic/import_daz/pull/127
+
+<img width="227" height="163" alt="skin-method-5 3" src="https://github.com/user-attachments/assets/ad3c5dca-a09f-4ac7-bc24-bb41c78c7787" />
+
 **note on material conversion.** The shaders imported from daz studio are converted from iray and in general may not be the best solution for cycles. The point is we need to convert iray features that cycles doesn't support or does in other ways so apprxomations are done. While the conversion quality is generally good, especially for bsdf, for best results you can replace some materials with native cycles shaders if you need to.
 
-**UNSUPPORTED SHADERS.** by Alessandro
+**UNSUPPORTED SHADERS.**
 
 Also, and this is very important, the importer does convert only specific iray shaders, that are commonly used for G3 G8 G9 figures and props. There's some support for 3delight shaders used in G1 G2 and old V3 V4 assets. There's no support for custom shaders created by PAs. When you import the scene you will get a warning message if unsupported shaders are found, in this case you can convert them to uber before exporting by applying the uber shader in daz studio.
 
