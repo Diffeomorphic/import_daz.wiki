@@ -92,7 +92,7 @@ Please note that eevee can't render volumes as cycles does, so if you use BSDF w
 
 **alternative sss.** In the global settings there's also "alternative sss" that's a different method you can try, this is contributed by Midnight Arrow.
 
-**update.** From version 5.3 the skin method has been revamped and extended. Now the iray option will use a new sss skin shader, contributed by cosmobot70, that preserves better the iray color.
+**update. From version 5.3.** The skin method has been revamped and extended. Now the iray option will use a new sss skin shader, contributed by cosmobot70, that preserves better the iray color.
 
 * **IRAY.** Uses a sss approximation close to the iray color, contributed by cosmobot70, affects both principled and BSDF.
 * **SSS.** Uses a sss approximation, this is the old standard where you needed to tweak the sss value, affects both principled and BSDF.
