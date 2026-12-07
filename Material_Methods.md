@@ -101,7 +101,7 @@ Please note that eevee can't render volumes as cycles does, so if you use BSDF w
 
 ref. https://github.com/Diffeomorphic/import_daz/pull/127
 
-<img width="227" height="163" alt="skin-method-5 3" src="https://github.com/user-attachments/assets/ad3c5dca-a09f-4ac7-bc24-bb41c78c7787" />
+<img width="224" height="205" alt="skin-5 3" src="https://github.com/user-attachments/assets/2b0f600d-1601-46f2-a680-69b166d6480d" />
 
 **note on material conversion.** The shaders imported from daz studio are converted from iray and in general may not be the best solution for cycles. The point is we need to convert iray features that cycles doesn't support or does in other ways so apprxomations are done. While the conversion quality is generally good, especially for bsdf, for best results you can replace some materials with native cycles shaders if you need to.
 
