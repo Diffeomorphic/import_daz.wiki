@@ -94,9 +94,9 @@ Please note that eevee can't render volumes as cycles does, so if you use BSDF w
 
 **update.** From version 5.3 the skin method has been revamped and extended. Now the iray option will use a new sss skin shader, contributed by cosmobot70, that preserves better the iray color.
 
-* **IRAY.** Uses a sss approximation close to the iray color, affects both principled and BSDF.
-* **SSS.** Uses a sss approximation, affects both principled and BSDF.
-* **Alternative SSS.** Uses an alternative sss approximation, affects both principled and BSDF.
+* **IRAY.** Uses a sss approximation close to the iray color, contributed by cosmobot70, affects both principled and BSDF.
+* **SSS.** Uses a sss approximation, this is the old standard where you needed to tweak the sss value, affects both principled and BSDF.
+* **Alternative SSS.** Uses an alternative sss approximation, contributed by Midnight Arrow, affects both principled and BSDF.
 * **Volume Skin.** Uses a true iray volumetric conversion for BSDF, this is the old "Iray" option just renamed.
 
 ref. https://github.com/Diffeomorphic/import_daz/pull/127
