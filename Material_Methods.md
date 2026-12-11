@@ -98,7 +98,7 @@ Please note that eevee can't render volumes as cycles does, so if you use BSDF w
 * **IRAY (Volume).** Uses a true iray volumetric conversion for BSDF, this is the old "Iray" option just renamed.
 * **SSS.** Uses a sss approximation, this is the old standard where you needed to tweak the sss value, kept for back-compatibility, affects both principled and BSDF.
 
-ref. https://github.com/Diffeomorphic/import_daz/pull/127
+ref. https://github.com/Diffeomorphic/import_daz/issues/129
 
 <img width="223" height="205" alt="skin-5 3" src="https://github.com/user-attachments/assets/4524ee31-5cf1-4995-a716-157fefeb3df1" />
 
