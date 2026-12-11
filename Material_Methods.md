@@ -92,16 +92,15 @@ Please note that eevee can't render volumes as cycles does, so if you use BSDF w
 
 **alternative sss.** In the global settings there's also "alternative sss" that's a different method you can try, this is contributed by Midnight Arrow.
 
-**update. From version 5.3.** The skin method has been revamped and extended. Now the iray option will use a new sss skin shader, contributed by cosmobot70, that preserves better the iray color.
+**update. From version 5.3.** The skin method has been revamped. There's a better sss skin shader, contributed by cosmobot70, that is close to the iray color in most cases. The alternative sss has beed removed.
 
-* **IRAY.** Uses a sss approximation close to the iray color, contributed by cosmobot70, affects both principled and BSDF.
-* **SSS.** Uses a sss approximation, this is the old standard where you needed to tweak the sss value, affects both principled and BSDF.
-* **Alternative SSS.** Uses an alternative sss approximation, contributed by Midnight Arrow, affects both principled and BSDF.
-* **Volume Skin.** Uses a true iray volumetric conversion for BSDF, this is the old "Iray" option just renamed.
+* **IRAY (SSS).** Uses a sss approximation close to the iray color, contributed by cosmobot70, affects both principled and BSDF.
+* **IRAY (Volume).** Uses a true iray volumetric conversion for BSDF, this is the old "Iray" option just renamed.
+* **SSS.** Uses a sss approximation, this is the old standard where you needed to tweak the sss value, kept for back-compatibility, affects both principled and BSDF.
 
 ref. https://github.com/Diffeomorphic/import_daz/pull/127
 
-<img width="224" height="205" alt="skin-5 3" src="https://github.com/user-attachments/assets/2b0f600d-1601-46f2-a680-69b166d6480d" />
+<img width="223" height="205" alt="skin-5 3" src="https://github.com/user-attachments/assets/4524ee31-5cf1-4995-a716-157fefeb3df1" />
 
 **note on material conversion.** The shaders imported from daz studio are converted from iray and in general may not be the best solution for cycles. The point is we need to convert iray features that cycles doesn't support or does in other ways so apprxomations are done. While the conversion quality is generally good, especially for bsdf, for best results you can replace some materials with native cycles shaders if you need to.
 
